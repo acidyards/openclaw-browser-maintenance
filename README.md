@@ -1,5 +1,7 @@
 # openclaw-browser-maintenance
 
+[Русская версия](README.ru.md)
+
 **Keep the OpenClaw browser fast and stable under 24/7 automation, without breaking running jobs.**
 
 If your agent drives the OpenClaw-managed Chrome around the clock, through `openclaw browser`, CDP, scrapers or page observers, the profile slowly fills with caches, service workers and storage. After a few days pages load slowly, CDP calls time out and tabs hang. Restarting fixes it. Restarting under a running job breaks the job.
